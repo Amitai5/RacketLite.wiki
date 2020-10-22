@@ -200,6 +200,86 @@ Computes the hyperbolic sine of a number.
 > 11013.232874703393
 <br />
 
+### Is Even
+```Racket
+(even? [integer]) -> boolean
+```
+Determines if some integer (exact or inexact) is even or not.
+> `(even? 2)`
+> <br />
+> #true
+<br />
+
+### Is Exact
+```Racket
+(exact? [number]) -> boolean
+```
+Determines whether some number is exact.
+> `(exact? #i 12.87)`
+> <br />
+> #false
+<br />
+
+### Is Integer
+```Racket
+(integer? [any]) -> boolean
+```
+Determines whether some value is an integer (exact or inexact).
+> `(integer? "hello world")`
+> <br />
+> #false
+<br />
+
+### Is Negative
+```Racket
+(negative? [number]) -> boolean
+```
+Determines if some number is strictly smaller than zero.
+> `(negative? -2)`
+> <br />
+> #true
+<br />
+
+### Is Number
+```Racket
+(number? [any]) -> boolean
+```
+Determines whether some value is a number.
+> `(number? "hello world")`
+> <br />
+> #false
+<br />
+
+### Is Odd
+```Racket
+(odd? [integer]) -> boolean
+```
+Determines if some integer (exact or inexact) is odd or not.
+> `(odd? 2)`
+> <br />
+> #false
+<br />
+
+### Is Positive
+```Racket
+(positive? [number]) -> boolean
+```
+Determines if some number is strictly larger than zero.
+> `(positive? -2)`
+> <br />
+> #false
+<br />
+
+### Is Zero
+```Racket
+(zero? [number]) -> boolean
+```
+Determines if some number is zero or not.
+> `(zero? 2)`
+> <br />
+> #false
+<br />
+
 ### Less Than
 ```Racket
 (< [number] [number] [number] ...) -> boolean
