@@ -1,5 +1,5 @@
 # RacketLite
-### [Overview](https://github.com/Amitai5/RacketLite/wiki/Home)
+### [Overview](https://github.com/Amitai5/RacketLite/wiki/Language-Overview)
 ### [1.0 Syntax](https://github.com/Amitai5/RacketLite/wiki/Syntax)
 ### [1.1 Numbers](https://github.com/Amitai5/RacketLite/wiki/Numbers)
 * Numeric Methods
