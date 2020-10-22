@@ -252,7 +252,7 @@ Determines the remainder of dividing the first by the second integer (exact or i
 ```Racket
 (round [number]) -> [integer]
 ```
-Rounds a number to an integer (rounds to even to break ties). See floor and ceiling.
+Rounds a number to an integer (rounds to even to break ties). See [floor](https://github.com/Amitai5/RacketLite/wiki/Numbers#floor) and [ceiling](https://github.com/Amitai5/RacketLite/wiki/Numbers#ceiling).
 > `(round 12.3)`
 > <br />
 > 12.0
@@ -262,7 +262,7 @@ Rounds a number to an integer (rounds to even to break ties). See floor and ceil
 ```Racket
 (sgn [number]) -> (union 1 or -1)
 ```
-Rounds a number to an integer (rounds to even to break ties). See [floor](https://github.com/Amitai5/RacketLite/wiki/Numbers#floor) and [ceiling](https://github.com/Amitai5/RacketLite/wiki/Numbers#ceiling).
+Determines the sign of a real number.
 > `(sgn -12)`
 > <br />
 > -1
