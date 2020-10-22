@@ -1,5 +1,5 @@
 # RacketLite
-### [Overview](https://github.com/Amitai5/RacketLite/wiki/Home)
+### [Home](https://github.com/Amitai5/RacketLite/wiki/Home)
 ### [1.0 Syntax](https://github.com/Amitai5/RacketLite/wiki/Syntax)
 ### [1.1 Numbers](https://github.com/Amitai5/RacketLite/wiki/Numbers)
 ### [1.2 Booleans](https://github.com/Amitai5/RacketLite/wiki/Booleans)
