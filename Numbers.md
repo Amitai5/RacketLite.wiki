@@ -1,3 +1,25 @@
+# Number Attributes
+
+### Integer
+An integer is a number that can be written without a fractional component. For example, 21, 4, 0, and -2048 are integers, while 9.75, √2, and 8+5i are not.
+
+### Exact
+An exact number is any number that is derived without any rounding or truncation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
+<br />
+```Racket
+(+ 2 2) -> 4
+```
+
+### Inexact
+An inexact number is any number that is derived with rounding or truncation. For example, a number derived from the function cosine would produce an inexact number where a number derived from the function add would not.
+<br />
+```Racket
+(sin 2) -> #i 0.90929742682
+```
+<br />
+
+# Number Methods
+
 ### Absolute Value
 ```Racket
 (abs [number]) -> number
