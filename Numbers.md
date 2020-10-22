@@ -8,14 +8,14 @@ Determines the absolute value of a real number.
 > 12
 <br />
 
-### ArcCosine
+### Add
 ```Racket
-(acos [number]) -> number
+(+ [number] [number] [number] ...) -> number
 ```
-Computes the arccosine (inverse of cos) of a number.
-> `(acos 0)`
+Adds up all numbers.
+> `(+ 1 2 3)`
 > <br />
-> 1.5707963267948966
+> 6
 <br />
 
 ### Add One
@@ -26,6 +26,16 @@ Increments the given number by one.
 > `(add1 2)`
 > <br />
 > 3
+<br />
+
+### ArcCosine
+```Racket
+(acos [number]) -> number
+```
+Computes the arccosine (inverse of cos) of a number.
+> `(acos 0)`
+> <br />
+> 1.5707963267948966
 <br />
 
 ### ArcSine
@@ -68,24 +78,24 @@ Computes the cosine of a number (radians).
 > -1.0
 <br />
 
-### Hyperbolic Cosine
+### Divide
 ```Racket
-(cosh [number]) -> number
+(/ [number] [number] [number] ...) -> number
 ```
-Computes the hyperbolic cosine of a number.
-> `(cosh 10)`
+Divides the first by the second (and all following) number(s).
+> `(/ 12 2 3)`
 > <br />
-> 11013.232920103324
+> 2
 <br />
 
-### Current Seconds
+### Exponential
 ```Racket
-(current-seconds) -> integer
+(exp [number]) -> number
 ```
-Determines the current time in seconds elapsed (since a platform-specific starting date in the case of Racket-Lite, Janurary 1st, 1 AD at 12:00:00 AM).
-> `(current-seconds)`
+Determines e raised to a number.
+> `(exp -2)`
 > <br />
-> 63738984180
+> 0.1353352832366127
 <br />
 
 ### Exponential
@@ -118,6 +128,26 @@ Determines the closest integer (exact or inexact) below a real number. See round
 > 12.0
 <br />
 
+### Hyperbolic Cosine
+```Racket
+(cosh [number]) -> number
+```
+Computes the hyperbolic cosine of a number.
+> `(cosh 10)`
+> <br />
+> 11013.232920103324
+<br />
+
+### Hyperbolic Sine
+```Racket
+(sinh [number]) -> number
+```
+Computes the hyperbolic sine of a number.
+> `(sinh 10)`
+> <br />
+> 11013.232874703393
+<br />
+
 ### Natural Logarithm
 ```Racket
 (log [number]) -> number
@@ -136,6 +166,16 @@ Finds the remainder of the division of the first number by the second.
 > `(modulo 9 2)`
 > <br />
 > 1
+<br />
+
+### Multiply
+```Racket
+(* [number] [number] [number] ...) -> number
+```
+Multiplies all numbers.
+> `(* 1 3 5)`
+> <br />
+> 15
 <br />
 
 ### Natural Logarithm
@@ -198,16 +238,6 @@ Computes the sine of a number (radians).
 > 1.2246467991473532e-16
 <br />
 
-### Hyperbolic Sine
-```Racket
-(sinh [number]) -> number
-```
-Computes the hyperbolic sine of a number.
-> `(sinh 10)`
-> <br />
-> 11013.232874703393
-<br />
-
 ### Square
 ```Racket
 (sqr [number]) -> number
@@ -226,6 +256,16 @@ Computes the square root of a number.
 > `(sqrt 9)`
 > <br />
 > 3
+<br />
+
+### Subtract
+```Racket
+(- [number] [number] [number] ...) -> number
+```
+Subtracts the second (and following) number(s) from the first; negates the number if there is only one argument.
+> `(- 5 3 1)`
+> <br />
+> 1
 <br />
 
 ### Subtract One
