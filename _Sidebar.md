@@ -1,4 +1,4 @@
-# Table of Contents
+# RacketLite
 ### 1.0 Pre-defined Variables
 ### 1.1 Syntax
 ### 1.2 Numbers
