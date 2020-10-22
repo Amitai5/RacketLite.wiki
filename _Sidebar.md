@@ -1,9 +1,14 @@
 # RacketLite
 ### [Home](https://github.com/Amitai5/RacketLite/wiki/Home)
 ### [1.0 Syntax](https://github.com/Amitai5/RacketLite/wiki/Syntax)
+* [**Interpreter Commands**](https://github.com/Amitai5/RacketLite/wiki/Syntax#interpreter-commands)
+* [**Define**](https://github.com/Amitai5/RacketLite/wiki/Syntax#define)
+* [**If**](https://github.com/Amitai5/RacketLite/wiki/Syntax#if)
+
 ### [1.1 Numbers](https://github.com/Amitai5/RacketLite/wiki/Numbers)
 * [**Number Attributes**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-attributes)
 * [**Number Methods**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-methods)
+
 ### [1.2 Booleans](https://github.com/Amitai5/RacketLite/wiki/Booleans)
 ### 1.3 Lists
 ### 1.4 Characters
