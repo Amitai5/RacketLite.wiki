@@ -88,26 +88,6 @@ Divides the first by the second (and all following) number(s).
 > 2
 <br />
 
-### Exponential
-```Racket
-(exp [number]) -> number
-```
-Determines e raised to a number.
-> `(exp -2)`
-> <br />
-> 0.1353352832366127
-<br />
-
-### Exponential
-```Racket
-(exp [number]) -> number
-```
-Determines e raised to a number.
-> `(exp -2)`
-> <br />
-> 0.1353352832366127
-<br />
-
 ### Exponent
 ```Racket
 (expt [number] [number]) -> number
@@ -116,6 +96,16 @@ Computes the power of the first to the second number.
 > `(expt 16 1/2)`
 > <br />
 > 4
+<br />
+
+### Exponential
+```Racket
+(exp [number]) -> number
+```
+Determines e raised to a number.
+> `(exp -2)`
+> <br />
+> 0.1353352832366127
 <br />
 
 ### Floor
