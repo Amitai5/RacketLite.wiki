@@ -98,6 +98,16 @@ Divides the first by the second (and all following) number(s).
 > 2
 <br />
 
+### Equal
+```Racket
+(= [number] [number] [number] ...) -> boolean
+```
+Compares numbers for equality.
+> `(= 2 3)`
+> <br />
+> #false
+<br />
+
 ### Exponent
 ```Racket
 (expt [number] [number]) -> number
@@ -128,6 +138,26 @@ Determines the closest integer (exact or inexact) below a real number. See round
 > 12.0
 <br />
 
+### Greater Than
+```Racket
+(> [number] [number] [number] ...) -> boolean
+```
+Compares (real) numbers for greater-than.
+> `(> 3 2)`
+> <br />
+> #true
+<br />
+
+### Greater Than or Equal
+```Racket
+(>= [number] [number] [number] ...) -> boolean
+```
+Compares (real) numbers for greater-than or equality.
+> `(>= 3 2)`
+> <br />
+> #true
+<br />
+
 ### Hyperbolic Cosine
 ```Racket
 (cosh [number]) -> number
@@ -146,6 +176,26 @@ Computes the hyperbolic sine of a number.
 > `(sinh 10)`
 > <br />
 > 11013.232874703393
+<br />
+
+### Less Than
+```Racket
+(< [number] [number] [number] ...) -> boolean
+```
+Compares (real) numbers for less-than.
+> `(< 2 2)`
+> <br />
+> #false
+<br />
+
+### Less Than Or Equal
+```Racket
+(<= [number] [number] [number] ...) -> boolean
+```
+Compares (real) numbers for less-than or equality.
+> `(<= 2 2)`
+> <br />
+> #true
 <br />
 
 ### Modulo
