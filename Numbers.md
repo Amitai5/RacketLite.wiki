@@ -78,6 +78,16 @@ Computes the cosine of a number (radians).
 > -1.0
 <br />
 
+### Current Seconds
+```Racket
+(current-seconds) -> integer
+```
+Determines the current time in seconds elapsed (since a platform-specific starting date in the case of Racket-Lite: January 1st, 1 AD at 12:00:00 AM).
+> `(current-seconds)`
+> <br />
+> 63738984180
+<br />
+
 ### Divide
 ```Racket
 (/ [number] [number] [number] ...) -> number
