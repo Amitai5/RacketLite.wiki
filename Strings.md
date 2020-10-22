@@ -1,5 +1,3 @@
-## String Methods
-
 ### String-Append
 ```Racket
 (string-append [string] [string] [string] ...) -> string
