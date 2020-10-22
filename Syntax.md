@@ -1,3 +1,12 @@
+### Interpreter Commands
+
+```Racket
+#help
+```
+Prints out all signatures for functions supported by the language in the current version. Used as a quick reference for syntax in Racket-Lite.
+
+<hr />
+
 ### Define
 ```Racket
 (define (name [variable] [variable] ...) [expression])
