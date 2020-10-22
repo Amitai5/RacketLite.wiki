@@ -117,3 +117,133 @@ Determines the closest integer (exact or inexact) below a real number. See round
 > <br />
 > 12.0
 <br />
+
+### Natural Logarithm
+```Racket
+(log [number]) -> number
+```
+Determines the base-e logarithm of a number.
+> `(log 12)`
+> <br />
+> 2.4849066497880004
+<br />
+
+### Modulo
+```Racket
+(modulo [integer] [integer]) -> integer
+```
+Finds the remainder of the division of the first number by the second.
+> `(modulo 9 2)`
+> <br />
+> 1
+<br />
+
+### Natural Logarithm
+```Racket
+(log [number]) -> number
+```
+Determines the base-e logarithm of a number.
+> `(log 12)`
+> <br />
+> 2.4849066497880004
+<br />
+
+### Random
+```Racket
+(random [natural]) -> natural
+```
+Generates a random natural number less than some given exact natural.
+> `(random 42)`
+> <br />
+> 11
+<br />
+
+### Remainder
+```Racket
+(remainder [integer] [integer]) -> [integer]
+```
+Determines the remainder of dividing the first by the second integer (exact or inexact).
+> `(remainder 9 2)`
+> <br />
+> 1
+<br />
+
+### Round
+```Racket
+(round [number]) -> [integer]
+```
+Rounds a real number to an integer (rounds to even to break ties). See floor and ceiling.
+> `(round 12.3)`
+> <br />
+> 12.0
+<br />
+
+### Sign
+```Racket
+(sgn [number]) -> (union 1 or -1)
+```
+Rounds a real number to an integer (rounds to even to break ties). See floor and ceiling.
+> `(sgn -12)`
+> <br />
+> -1
+<br />
+
+### Sine
+```Racket
+(sin [number]) -> number
+```
+Computes the sine of a number (radians).
+> `(sin pi)`
+> <br />
+> 1.2246467991473532e-16
+<br />
+
+### Hyperbolic Sine
+```Racket
+(sinh [number]) -> number
+```
+Computes the hyperbolic sine of a number.
+> `(sinh 10)`
+> <br />
+> 11013.232874703393
+<br />
+
+### Square
+```Racket
+(sqr [number]) -> number
+```
+Computes the square of a number.
+> `(sqr 8)`
+> <br />
+> 64
+<br />
+
+### Square Root
+```Racket
+(sqrt [number]) -> number
+```
+Computes the square root of a number.
+> `(sqrt 9)`
+> <br />
+> 3
+<br />
+
+### Subtract One
+```Racket
+(sub1 [number]) -> number
+```
+Decrements the given number by one.
+> `(sub1 2)`
+> <br />
+> 1
+<br />
+
+### Tangent
+```Racket
+(tan [number]) -> number
+```
+Computes the tangent of a number (radians).
+> `(tan pi)`
+> <br />
+> -1.2246467991473532e-16
+<br />
