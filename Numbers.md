@@ -2,7 +2,7 @@
 ```Racket
 (abs [number]) -> number
 ```
-Determines the absolute value of a real number.
+Determines the absolute value of a number.
 > `(abs -12)`
 > <br />
 > 12
@@ -62,7 +62,7 @@ Computes the arctangent of the given number.
 ```Racket
 (ceiling [number]) -> integer
 ```
-Determines the closest integer (exact or inexact) above a real number. See round.
+Determines the closest integer (exact or inexact) above a number. See [round](https://github.com/Amitai5/RacketLite/wiki/Numbers#round).
 > `(ceiling 12.3)`
 > <br />
 > 13.0
@@ -132,7 +132,7 @@ Determines e raised to a number.
 ```Racket
 (floor [number]) -> integer
 ```
-Determines the closest integer (exact or inexact) below a real number. See round.
+Determines the closest integer (exact or inexact) below a number. See [round](https://github.com/Amitai5/RacketLite/wiki/Numbers#round).
 > `(floor 12.3)`
 > <br />
 > 12.0
@@ -142,7 +142,7 @@ Determines the closest integer (exact or inexact) below a real number. See round
 ```Racket
 (> [number] [number] [number] ...) -> boolean
 ```
-Compares (real) numbers for greater-than.
+Compares numbers for greater-than.
 > `(> 3 2)`
 > <br />
 > #true
@@ -152,7 +152,7 @@ Compares (real) numbers for greater-than.
 ```Racket
 (>= [number] [number] [number] ...) -> boolean
 ```
-Compares (real) numbers for greater-than or equality.
+Compares numbers for greater-than or equality.
 > `(>= 3 2)`
 > <br />
 > #true
@@ -182,7 +182,7 @@ Computes the hyperbolic sine of a number.
 ```Racket
 (< [number] [number] [number] ...) -> boolean
 ```
-Compares (real) numbers for less-than.
+Compares numbers for less-than.
 > `(< 2 2)`
 > <br />
 > #false
@@ -192,7 +192,7 @@ Compares (real) numbers for less-than.
 ```Racket
 (<= [number] [number] [number] ...) -> boolean
 ```
-Compares (real) numbers for less-than or equality.
+Compares numbers for less-than or equality.
 > `(<= 2 2)`
 > <br />
 > #true
@@ -252,7 +252,7 @@ Determines the remainder of dividing the first by the second integer (exact or i
 ```Racket
 (round [number]) -> [integer]
 ```
-Rounds a real number to an integer (rounds to even to break ties). See floor and ceiling.
+Rounds a number to an integer (rounds to even to break ties). See floor and ceiling.
 > `(round 12.3)`
 > <br />
 > 12.0
@@ -262,7 +262,7 @@ Rounds a real number to an integer (rounds to even to break ties). See floor and
 ```Racket
 (sgn [number]) -> (union 1 or -1)
 ```
-Rounds a real number to an integer (rounds to even to break ties). See floor and ceiling.
+Rounds a number to an integer (rounds to even to break ties). See [floor](https://github.com/Amitai5/RacketLite/wiki/Numbers#floor) and [ceiling](https://github.com/Amitai5/RacketLite/wiki/Numbers#ceiling).
 > `(sgn -12)`
 > <br />
 > -1
