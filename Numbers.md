@@ -138,16 +138,6 @@ Computes the hyperbolic sine of a number.
 > 11013.232874703393
 <br />
 
-### Natural Logarithm
-```Racket
-(log [number]) -> number
-```
-Determines the base-e logarithm of a number.
-> `(log 12)`
-> <br />
-> 2.4849066497880004
-<br />
-
 ### Modulo
 ```Racket
 (modulo [integer] [integer]) -> integer
