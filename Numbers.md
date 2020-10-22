@@ -1,3 +1,3 @@
-## Number Types:
+### Number Types:
 * Number (default)
 * Integer
