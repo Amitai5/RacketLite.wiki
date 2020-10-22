@@ -5,6 +5,11 @@
 ```
 Prints out all signatures for functions supported by the language in the current version. Used as a quick reference for syntax in Racket-Lite.
 
+```Racket
+#clear
+```
+Clears the Racket-Lite window.
+
 <hr />
 
 ### Define
