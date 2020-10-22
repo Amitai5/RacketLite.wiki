@@ -10,8 +10,7 @@ The function name’s cannot be the same as that of another function or variable
 ```
 Defines a variable called name with the value of _expression_. The variable name’s cannot be the same as that of another function or variable, and the name itself must not appear in _expression_.
 
-<br />
-<br />
+<hr />
 
 ### If
 ```Racket
