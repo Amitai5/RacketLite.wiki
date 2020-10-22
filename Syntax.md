@@ -8,7 +8,7 @@ The function name’s cannot be the same as that of another function or variable
 ```Racket
 (define name [expression])
 ```
-Defines a variable called name with the value of [expression]. The variable name’s cannot be the same as that of another function or variable, and the name itself must not appear in [expression].
+Defines a variable called name with the value of _expression_. The variable name’s cannot be the same as that of another function or variable, and the name itself must not appear in _expression_.
 
 <br />
 <br />
@@ -19,6 +19,6 @@ Defines a variable called name with the value of [expression]. The variable name
     [then-answer-expression]
     [else-answer-expression])
 ```
-When the value of [question-expression] is #true, if evaluates and/or returns the [then-answer-expression]. 
-When the the value of [question-expression] is #false, if evaluates and/or returns the [else-answer-expression].
-If the [question-expression] is neither #true nor #false, if reports an error.
+When the value of _question-expression_ is #true, if evaluates and/or returns the _then-answer-expression_. 
+When the value of _question-expression_ is #false, if evaluates and/or returns the _else-answer-expression_.
+If the _question-expression_ is neither #true nor #false, if reports an error.
