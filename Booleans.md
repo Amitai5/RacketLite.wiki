@@ -17,7 +17,7 @@ If any of the expressions evaluate to a value other than #true or #false, or rep
 (not [boolean]) -> boolean
 ```
 Negates a boolean value.
-> `not #false)`
+> `(not #false)`
 > <br />
 > #true
 <br />
