@@ -364,7 +364,7 @@ Rounds a number to an integer (rounds to even to break ties). See [floor](https:
 ```Racket
 (sgn [number]) -> (union 1 or -1)
 ```
-Determines the sign of a real number.
+Determines the sign of a number.
 > `(sgn -12)`
 > <br />
 > -1
