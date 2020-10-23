@@ -428,7 +428,7 @@ Divides the first integer (also called dividend) by the second integer (also kno
 ```Racket
 (random [natural]) -> natural
 ```
-Generates a random natural number less than some given exact natural.
+Generates a random natural number less than or equal to some given natural.
 > `(random 42)`
 > <br />
 > 11
