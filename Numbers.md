@@ -24,14 +24,14 @@ An integer is a rational number that can be written without a fractional compone
 ### Exact
 An exact number is any number that is derived without any assumption or estimation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
 ```Racket
-(+ 2 2) -> 4
+(exact? 2) -> #true
 ```
 <br />
 
 ### Inexact
 An inexact number is any number that is derived with rounding or truncation. For example, a number derived from the function cosine would produce an inexact number where a number derived from the function add would not.
 ```Racket
-(sin 2) -> #i0.90929742682
+(exact? #i3.14159) -> #false
 ```
 <br />
 
