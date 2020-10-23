@@ -180,6 +180,16 @@ Compares numbers for greater-than or equality.
 > #true
 <br />
 
+### Greatest Common Divisor
+```Racket
+(gcd [integer] [integer] [integer] ...) -> integer
+```
+Determines the greatest common divisor of two integers (exact or inexact).
+> `(gcd 6 12 8)`
+> <br />
+> 2
+<br />
+
 ### Hyperbolic Cosine
 ```Racket
 (cosh [number]) -> number
@@ -298,6 +308,16 @@ Compares numbers for less-than or equality.
 > `(<= 2 2)`
 > <br />
 > #true
+<br />
+
+### Least Common Multiple
+```Racket
+(lcm [integer] [integer] [integer] ...) -> integer
+```
+Determines the least common multiple of two integers (exact or inexact).
+> `(lcm 6 12 8)`
+> <br />
+> 24
 <br />
 
 ### Modulo
