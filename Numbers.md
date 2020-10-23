@@ -21,10 +21,17 @@ An integer is a rational number that can be written without a fractional compone
 ```
 <br />
 
+### Natural
+A natural is a positive integer not including zero, more commonly known as counting numbers. For example, 21, 4, 1, and 2048 are integers, while 0, -1, 9.75, π, and √2 are not.
+```Racket
+(natural? 1) -> #true
+```
+<br />
+
 ### Exact
 An exact number is any number that is derived without any assumption or estimation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
 ```Racket
-(exact? 2) -> #true
+(exact? -20) -> #true
 ```
 <br />
 
