@@ -61,6 +61,16 @@ If any of the expressions evaluate to a value other than #true or #false, or rep
 
 ## Boolean Conversions
 
+### Boolean To Integer
+```Racket
+(boolean->integer [boolean]) -> integer
+```
+Produces an integer for the given boolean.
+> `(boolean->integer #true)`
+> <br />
+> 1
+<br />
+
 ### Boolean To String
 ```Racket
 (boolean->string [boolean]) -> string
