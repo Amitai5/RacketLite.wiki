@@ -22,7 +22,7 @@ An integer is a rational number that can be written without a fractional compone
 <br />
 
 ### Natural
-A natural is a positive integer not including zero, more commonly known as counting numbers. For example, 21, 4, 1, and 2048 are integers, while 0, -1, 9.75, π, and √2 are not.
+A natural is a positive integer not including zero, more commonly referred to as the counting numbers. For example, 21, 4, 1, and 2048 are all naturals, while 0, -1, 9.75, π, and √2 are not.
 ```Racket
 (natural? 1) -> #true
 ```
