@@ -14,7 +14,7 @@ An irrational number is any number that cannot be expressed as the quotient or f
 ```
 <br />
 
-### Integer (aka Natural)
+### Integer
 An integer is a rational number that can be written without a fractional component. For example, 21, 4, 0, and -2048 are integers, while 9.75, π, and √2 are not.
 ```Racket
 (integer? 1.234) -> #false
