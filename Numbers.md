@@ -280,6 +280,16 @@ Determines if some number is strictly larger than zero.
 > #false
 <br />
 
+### Is Rational
+```Racket
+(rational? [any]) -> boolean
+```
+Determines whether some value is a rational number.
+> `(rational? #i3.141592653589793)`
+> <br />
+> #false
+<br />
+
 ### Is Zero
 ```Racket
 (zero? [number]) -> boolean
@@ -320,6 +330,26 @@ Determines the least common multiple of two integers (exact or inexact).
 > 24
 <br />
 
+### Maximum
+```Racket
+(max [number] [number] [number] ...) -> number
+```
+Determines the largest number (AKA the maximum).
+> `(max 36 25 16 9)`
+> <br />
+> 36
+<br />
+
+### Minimum
+```Racket
+(min [number] [number] [number] ...) -> number
+```
+Determines the smallest number (AKA the minimum).
+> `(min 36 25 16 9)`
+> <br />
+> 9
+<br />
+
 ### Modulo
 ```Racket
 (modulo [integer] [integer]) -> integer
@@ -348,6 +378,16 @@ Determines the base-e logarithm of a number.
 > `(log 12)`
 > <br />
 > #i2.4849066497880004
+<br />
+
+### Quotient
+```Racket
+(quotient [integer] [integer]) -> integer
+```
+Divides the first integer (also called dividend) by the second integer (also known as the divisor) to obtain the quotient.
+> `(quotient 9 2)`
+> <br />
+> #4
 <br />
 
 ### Random
