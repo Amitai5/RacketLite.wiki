@@ -1,3 +1,5 @@
+## Boolean Methods
+
 ### And
 ```Racket
 (and expression expression expression ...) -> boolean
@@ -21,3 +23,6 @@ Negates a boolean value.
 > <br />
 > #true
 <br />
+
+## Boolean Conversions
+
