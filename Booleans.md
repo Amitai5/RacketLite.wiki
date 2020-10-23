@@ -56,6 +56,8 @@ Evaluates to #true as soon as one of the expressions is #true (and the expressio
 If any of the expressions evaluate to a value other than #true or #false, or reports an error.
 <br />
 
+<br />
+
 ## Boolean Conversions
 
 ### Boolean To String
