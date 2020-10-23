@@ -506,3 +506,35 @@ Computes the tangent of a number (radians).
 > <br />
 > #i-1.2246467991473532e-16
 <br />
+
+# Conversion Methods
+
+### Exact To Inexact
+```Racket
+(exact->inexact [number]) -> number
+```
+Converts an exact number to an inexact one.
+> `(exact->inexact 12)`
+> <br />
+> #i12.0
+<br />
+
+### Inexact To Exact
+```Racket
+(inexact->exact [number]) -> number
+```
+Approximates an inexact number by an exact one.
+> `(exact->inexact #i12.0)`
+> <br />
+> 12.0
+<br />
+
+### Number To String
+```Racket
+(number->string [number]) -> string
+```
+Converts a number to a string.
+> `(number->string 65)`
+> <br />
+> "65"
+<br />
