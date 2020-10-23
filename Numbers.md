@@ -5,29 +5,31 @@ A rational number is any number that can be expressed as the quotient or fractio
 ```Racket
 (rational? 1.234) -> #true
 ```
+<br />
 
 ### Irrational
 An irrational number is any number that cannot be expressed as the quotient or fraction of two integers. For example, √2, √-1, e, and π are all irrational numbers, while 12, 1.75, and 1/11 are not.
 ```Racket
 (rational? pi) -> #false
 ```
+<br />
 
 ### Integer
 An integer is a rational number that can be written without a fractional component. For example, 21, 4, 0, and -2048 are integers, while 9.75, π, and √2 are not.
 ```Racket
 (integer? 1.234) -> #false
 ```
+<br />
 
 ### Exact
 An exact number is any number that is derived without any assumption or estimation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
-<br />
 ```Racket
 (+ 2 2) -> 4
 ```
+<br />
 
 ### Inexact
 An inexact number is any number that is derived with rounding or truncation. For example, a number derived from the function cosine would produce an inexact number where a number derived from the function add would not.
-<br />
 ```Racket
 (sin 2) -> #i0.90929742682
 ```
