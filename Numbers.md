@@ -257,6 +257,16 @@ Determines whether some value is an integer (exact or inexact).
 > #false
 <br />
 
+### Is Natural
+```Racket
+(natural? [any]) -> boolean
+```
+Determines whether some value is a natural (exact or inexact).
+> `(natural? -2)`
+> <br />
+> #false
+<br />
+
 ### Is Negative
 ```Racket
 (negative? [number]) -> boolean
