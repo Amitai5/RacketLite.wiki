@@ -14,7 +14,7 @@ An exact number is any number that is derived without any rounding or truncation
 An inexact number is any number that is derived with rounding or truncation. For example, a number derived from the function cosine would produce an inexact number where a number derived from the function add would not.
 <br />
 ```Racket
-(sin 2) -> #i 0.90929742682
+(sin 2) -> #i0.90929742682
 ```
 <br />
 
@@ -57,7 +57,7 @@ Increments the given number by one.
 Computes the arccosine (inverse of cos) of a number.
 > `(acos 0)`
 > <br />
-> 1.5707963267948966
+> #i1.5707963267948966
 <br />
 
 ### ArcSine
@@ -67,7 +67,7 @@ Computes the arccosine (inverse of cos) of a number.
 Computes the arcsine (inverse of sin) of a number.
 > `(asin 0)`
 > <br />
-> 0
+> #i0.0
 <br />
 
 ### ArcTangent
@@ -77,7 +77,7 @@ Computes the arcsine (inverse of sin) of a number.
 Computes the arctangent of the given number.
 > `(atan 0)`
 > <br />
-> 0
+> #i0.0
 <br />
 
 ### Ceiling
@@ -97,7 +97,7 @@ Determines the closest integer (exact or inexact) above a number. See [round](ht
 Computes the cosine of a number (radians).
 > `(cos pi)`
 > <br />
-> -1.0
+> #i-1.0
 <br />
 
 ### Current Seconds
@@ -147,7 +147,7 @@ Computes the power of the first to the second number.
 Determines e raised to a number.
 > `(exp -2)`
 > <br />
-> 0.1353352832366127
+> #i0.1353352832366127
 <br />
 
 ### Floor
@@ -187,7 +187,7 @@ Compares numbers for greater-than or equality.
 Computes the hyperbolic cosine of a number.
 > `(cosh 10)`
 > <br />
-> 11013.232920103324
+> #i11013.232920103324
 <br />
 
 ### Hyperbolic Sine
@@ -197,7 +197,7 @@ Computes the hyperbolic cosine of a number.
 Computes the hyperbolic sine of a number.
 > `(sinh 10)`
 > <br />
-> 11013.232874703393
+> #i11013.232874703393
 <br />
 
 ### Is Even
@@ -215,7 +215,7 @@ Determines if some integer (exact or inexact) is even or not.
 (exact? [number]) -> boolean
 ```
 Determines whether some number is exact.
-> `(exact? #i 12.87)`
+> `(exact? #i12.87)`
 > <br />
 > #false
 <br />
@@ -327,7 +327,7 @@ Multiplies all numbers.
 Determines the base-e logarithm of a number.
 > `(log 12)`
 > <br />
-> 2.4849066497880004
+> #i2.4849066497880004
 <br />
 
 ### Random
@@ -377,7 +377,7 @@ Determines the sign of a number.
 Computes the sine of a number (radians).
 > `(sin pi)`
 > <br />
-> 1.2246467991473532e-16
+> #i1.2246467991473532e-16
 <br />
 
 ### Square
@@ -427,5 +427,5 @@ Decrements the given number by one.
 Computes the tangent of a number (radians).
 > `(tan pi)`
 > <br />
-> -1.2246467991473532e-16
+> #i-1.2246467991473532e-16
 <br />
