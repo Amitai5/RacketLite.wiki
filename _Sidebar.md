@@ -8,6 +8,7 @@
 ### [1.1 Numbers](https://github.com/Amitai5/RacketLite/wiki/Numbers)
 * [**Number Attributes**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-attributes)
 * [**Number Methods**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-methods)
+* [**Conversion Methods**](https://github.com/Amitai5/RacketLite/wiki/Numbers#conversion-methods)
 
 ### [1.2 Booleans](https://github.com/Amitai5/RacketLite/wiki/Booleans)
 ### 1.3 Lists
