@@ -11,6 +11,9 @@
 * [**Conversion Methods**](https://github.com/Amitai5/RacketLite/wiki/Numbers#conversion-methods)
 
 ### [1.2 Booleans](https://github.com/Amitai5/RacketLite/wiki/Booleans)
+* [**Boolean Methods**](https://github.com/Amitai5/RacketLite/wiki/Booleans#boolean-methods)
+* [**Boolean Conversions**](https://github.com/Amitai5/RacketLite/wiki/Booleans#boolean-conversions)
+
 ### 1.3 Lists
 ### 1.4 Characters
 ### [1.5 Strings](https://github.com/Amitai5/RacketLite/wiki/Strings)
