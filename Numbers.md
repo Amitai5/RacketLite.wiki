@@ -4,7 +4,7 @@
 An integer is a number that can be written without a fractional component. For example, 21, 4, 0, and -2048 are integers, while 9.75, √2, and 8+5i are not.
 
 ### Exact
-An exact number is any number that is derived without any rounding or truncation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
+An exact number is any number that is derived without any assumption or estimation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
 <br />
 ```Racket
 (+ 2 2) -> 4
