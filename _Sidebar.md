@@ -6,7 +6,7 @@
 * [**If**](https://github.com/Amitai5/RacketLite/wiki/Syntax#if)
 
 ### [1.1 Numbers](https://github.com/Amitai5/RacketLite/wiki/Numbers)
-* [**Number Attributes**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-attributes)
+* [**Number /**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-attributes)
 * [**Number Methods**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-methods)
 
 ### [1.2 Booleans](https://github.com/Amitai5/RacketLite/wiki/Booleans)
