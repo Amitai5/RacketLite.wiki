@@ -1,7 +1,13 @@
 # Number Attributes
 
+### Rational
+A rational number is any number that can be expressed as the quotient or fraction of two integers. For example, 12, 2.75, and 1/9 are all rational numbers, while √2, √-1, e, and π are not.
+
+### Irrational
+An irrational number is any number that cannot be expressed as the quotient or fraction of two integers. For example, √2, √-1, e, and π are all irrational numbers, while 12, 1.75, and 1/11 are not.
+
 ### Integer
-An integer is a number that can be written without a fractional component. For example, 21, 4, 0, and -2048 are integers, while 9.75, √2, and 8+5i are not.
+An integer is a rational number that can be written without a fractional component. For example, 21, 4, 0, and -2048 are integers, while 9.75, π, and √2 are not.
 
 ### Exact
 An exact number is any number that is derived without any assumption or estimation. For example, a number derived from the function sine would not produce an exact number where a number derived from the function add would.
