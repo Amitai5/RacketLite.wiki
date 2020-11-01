@@ -35,3 +35,12 @@ Defines a variable called name with the value of _expression_. The variable name
 When the value of _question-expression_ is #true, if evaluates and/or returns the _then-answer-expression_. 
 When the value of _question-expression_ is #false, if evaluates and/or returns the _else-answer-expression_.
 If the _question-expression_ is neither #true nor #false, if reports an error.
+
+<hr />
+
+### Local
+```Racket
+(local [definition-expression] [expression])
+```
+Groups related definitions for use in the following expression. Each definition can be either define or define-struct.
+When evaluating local, each definition is evaluated in order, and finally, the body expression is evaluated. Only the expressions within the local (including the right-hand-sides of the definitions and the expression) may refer to the names defined by the definitions. If a name defined in the local is the same as a top-level binding, the inner one “shadows” the outer one. That is, inside the local, any references to that name refer to the inner one.
