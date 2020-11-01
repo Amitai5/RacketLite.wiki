@@ -4,7 +4,7 @@
 * [**Interpreter Commands**](https://github.com/Amitai5/RacketLite/wiki/Syntax#interpreter-commands)
 * [**Define**](https://github.com/Amitai5/RacketLite/wiki/Syntax#define)
 * [**If**](https://github.com/Amitai5/RacketLite/wiki/Syntax#if)
-* [**Local**](https://github.com/Amitai5/RacketLite/wiki/Syntax#if)
+* [**Local**](https://github.com/Amitai5/RacketLite/wiki/Syntax#local)
 
 ### [1.1 Numbers](https://github.com/Amitai5/RacketLite/wiki/Numbers)
 * [**Number Attributes**](https://github.com/Amitai5/RacketLite/wiki/Numbers#number-attributes)
