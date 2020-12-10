@@ -421,7 +421,7 @@ Determines the base-e logarithm of a number.
 Divides the first integer (also called dividend) by the second integer (also known as the divisor) to obtain the quotient.
 > `(quotient 9 2)`
 > <br />
-> #4
+> 4
 <br />
 
 ### Random
