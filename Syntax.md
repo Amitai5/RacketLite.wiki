@@ -6,7 +6,7 @@
 Opens the Racket-Lite online help for functions supported by the language in the current version.
 
 ```Racket
-#ldf
+#loadFile
 ```
 Loads/Reads a Racket (*.rkt) file and interprets it.
 
