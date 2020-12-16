@@ -4,17 +4,19 @@
 #help
 ```
 Opens the Racket-Lite online help for functions supported by the language in the current version.
-<hr />
+<br />
 
 ```Racket
 #loadFile
 ```
 Loads/Reads a Racket (*.rkt) file and interprets it.
+<br />
 
 ```Racket
 #clear
 ```
 Clears the Racket-Lite window.
+<br />
 
 <hr />
 
