@@ -4,6 +4,7 @@
 #help
 ```
 Opens the Racket-Lite online help for functions supported by the language in the current version.
+<hr />
 
 ```Racket
 #loadFile
