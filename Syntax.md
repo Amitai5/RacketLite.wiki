@@ -3,7 +3,12 @@
 ```Racket
 #help
 ```
-Prints out all signatures for functions supported by the language in the current version. Used as a quick reference for syntax in Racket-Lite.
+Opens the Racket-Lite online help for functions supported by the language in the current version.
+
+```Racket
+#ldf
+```
+Loads/Reads a Racket (*.rkt) file and interprets it.
 
 ```Racket
 #clear
