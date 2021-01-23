@@ -1,3 +1,16 @@
+### String-Alphabetic
+```Racket
+(string-alphabetic? [string]) -> boolean
+```
+Determines whether all ’letters’ in the string are alphabetic.
+> `(string-alphabetic? "123")`
+> <br />
+> #false
+> `(string-alphabetic? "abc")`
+> <br />
+> #true
+<br />
+
 ### String-Append
 ```Racket
 (string-append [string] [string] [string] ...) -> string
