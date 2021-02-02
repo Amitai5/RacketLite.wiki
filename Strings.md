@@ -20,10 +20,10 @@ Concatenates the characters of several strings.
 
 ### String Contains
 ```Racket
-(string-contains [string] [string]) -> boolean
+(string-contains? [string] [string]) -> boolean
 ```
 Determines whether the first string appears literally in the second one.
-> `(string-contains "at" "cat")`
+> `(string-contains? "at" "cat")`
 > <br />
 > #true
 <br />
