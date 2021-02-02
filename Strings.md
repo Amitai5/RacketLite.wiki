@@ -1,3 +1,5 @@
+## String Methods
+
 ### String Alphabetic
 ```Racket
 (string-alphabetic? [string]) -> boolean
